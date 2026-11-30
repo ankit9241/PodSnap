@@ -1,4 +1,4 @@
-# PodSnap - AI Podcast Clipper
+# SnapPod - AI Podcast Clipper
 
 PodSnap is an AI-powered podcast clipper that automatically transcribes audio, extracts viral moments using Gemini AI, dynamically crops widescreen videos into 9:16 vertical shorts using active speaker detection (TalkNet), and burns custom subtitles.
 
